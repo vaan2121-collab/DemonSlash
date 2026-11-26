@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Demon Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Игра Demon Shooter"></canvas>
+    <audio id="music" src="assets/rollin.mp3" loop preload="auto"></audio>
+    <section class="hud">
+      <div class="brand">DEMON <span>SHOOTER</span></div>
+      <div class="stats"><b id="score">0</b><small>ОЧКИ</small></div>
+      <div class="stats"><b id="weapon">ПИСТОЛЕТ</b><small>ОРУЖИЕ</small></div>
+      <div class="stats power-stats"><b id="powerups">⚡0 · ◆0</b><small>УСИЛЕНИЯ</small></div>
+      <div class="health"><span>ЖИЗНЬ</span><i><em id="healthBar"></em></i></div>
+    </section>
+    <div id="message" class="message">
+      <h1>ОХОТА НА ДЕМОНОВ</h1>
+      <p>Веди героя пальцем. Он сам стреляет в ближайшего врага.</p>
+      <button id="start">НАЧАТЬ ОХОТУ</button>
+    </div>
+    <div class="hint">Собирай светящиеся капсулы оружия</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

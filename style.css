@@ -1,0 +1,11 @@
+:root { color-scheme: dark; font-family: Arial, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #090d12; overflow: hidden; }
+body { display: grid; place-items: center; }
+.game-shell { position: relative; width: min(100vw, 540px); height: 100dvh; max-height: 960px; overflow: hidden; background: #111b20; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.hud { position: absolute; inset: 0 0 auto; display: grid; grid-template-columns: 1.05fr .48fr .75fr .7fr; gap: 6px; padding: calc(14px + env(safe-area-inset-top)) 14px 12px; pointer-events: none; background: linear-gradient(#081017dd, transparent); }
+.brand { font-size: 15px; font-weight: 900; letter-spacing: 1px; color: #fff; align-self: center; }.brand span { color: #ff5363; }
+.stats { text-align: center; }.stats b { display: block; font-size: 16px; color: #fff; }.stats small, .health span { font-size: 8px; letter-spacing: 1px; color: #91a2ad; }
+.health { position: absolute; right: 14px; top: 76px; width: 120px; text-align: right; }.health i { display: block; height: 7px; margin-top: 4px; border-radius: 6px; background: #26343b; overflow: hidden; }.health em { display: block; width: 100%; height: 100%; background: #f23e58; transition: width .2s; }
+.message { position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; gap: 14px; padding: 28px; text-align: center; background: radial-gradient(circle, #172832bb, #070b0edd); }.message.hidden { display: none; }.message h1 { margin: 0; color: #fff; font-size: clamp(26px, 8vw, 42px); letter-spacing: 2px; text-shadow: 0 4px #752331; }.message p { max-width: 340px; margin: 0; color: #c5d0d5; line-height: 1.45; }.message button { border: 0; border-radius: 9px; padding: 15px 24px; color: white; background: #e33c52; font-weight: 900; letter-spacing: 1px; box-shadow: 0 5px #8f2030; cursor: pointer; }.message button:active { transform: translateY(3px); box-shadow: 0 2px #8f2030; }.hint { position: absolute; bottom: calc(14px + env(safe-area-inset-bottom)); width: 100%; text-align: center; font-size: 10px; letter-spacing: 1px; color: #82919a; pointer-events: none; }
